@@ -1,0 +1,47 @@
+/* public/style.css */
+body {
+    font-family: 'Roboto', sans-serif;
+}
+
+.logo {
+    font-family: 'Creepster', cursive;
+}
+
+/* Task card animation */
+.task-card {
+    transition: all 0.3s ease;
+}
+
+.task-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+}
+
+/* Toggle switch */
+input:checked ~ .dot {
+    transform: translateX(100%);
+    background-color: #FF5D73;
+}
+
+input:checked ~ .block {
+    background-color: rgba(255, 93, 115, 0.2);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1B1525;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #8B5FBF;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #C73659;
+}
